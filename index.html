@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>مطعم أحمد درباس | أفضل المأكولات الشرقية في عمان</title>
+    <meta name="description" content="مطعم أحمد درباس يقدم أشهى المأكولات الشرقية والعربية في عمان، الأردن. تجربة طعام لا تُنسى مع أطباق تقليدية وأجواء مميزة.">
+    <meta name="keywords" content="مطعم أحمد درباس, مطاعم عمان, مطاعم الأردن, مأكولات شرقية, مطعم عربي, أحمد درباس, طعام عربي">
+    <meta name="author" content="مطعم أحمد درباس">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="مطعم أحمد درباس | أفضل المأكولات الشرقية">
+    <meta property="og:description" content="تمتع بأشهى الأطباق الشرقية في مطعم أحمد درباس">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:locale" content="ar_AR">
+    
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "مطعم أحمد درباس",
+      "description": "مطعم متخصص في المأكولات الشرقية والعربية",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "شارع الملك عبدالله الثاني",
+        "addressLocality": "عمان",
+        "addressCountry": "JO"
+      },
+      "telephone": "+962-6-XXXXXXX",
+      "servesCuisine": ["Middle Eastern", "Arabic"],
+      "priceRange": "$$",
+      "openingHours": "Sa-Th 10:00-23:00, Fr 13:00-23:00"
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+        }
+        
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1.5rem 5%;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #d4af37;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #d4af37;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 4rem 5%;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23d4af37" width="1200" height="600"/><circle fill="%23fff" opacity="0.1" cx="200" cy="150" r="100"/><circle fill="%23fff" opacity="0.1" cx="800" cy="400" r="150"/></svg>');
+            background-size: cover;
+            color: white;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+        }
+        
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 3rem;
+            background: #d4af37;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(212, 175, 55, 0.6);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+        
+        section {
+            margin-bottom: 4rem;
+        }
+        
+        h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .menu-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+        }
+        
+        .menu-item h3 {
+            color: #d4af37;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .menu-item p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #2a5298;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .feature {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature h3 {
+            color: #d4af37;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .contact-item {
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        .contact-item h3 {
+            color: #d4af37;
+            margin-bottom: 0.5rem;
+        }
+        
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+            padding: 2rem 5%;
+            margin-top: 4rem;
+        }
+
+        .search-container {
+            position: fixed;
+            top: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 600px;
+            z-index: 2000;
+        }
+
+        #searchBox {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            font-size: 1.1rem;
+            border: 3px solid #d4af37;
+            border-radius: 50px;
+            outline: none;
+            background: white;
+            box-shadow: 0 5px 30px rgba(0,0,0,0.3);
+            font-family: inherit;
+        }
+
+        #searchBox:focus {
+            border-color: #2a5298;
+            box-shadow: 0 8px 40px rgba(42, 82, 152, 0.4);
+        }
+
+        #searchResults {
+            display: none;
+            background: white;
+            margin-top: 1rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .search-result-item {
+            padding: 1.5rem;
+            border-bottom: 1px solid #eee;
+            transition: background 0.3s;
+            cursor: pointer;
+        }
+
+        .search-result-item:last-child {
+            border-bottom: none;
+        }
+
+        .search-result-item:hover {
+            background: #f8f8f8;
+        }
+
+        .search-result-item h4 {
+            color: #d4af37;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .search-result-item p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .result-price {
+            color: #2a5298;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .no-results {
+            padding: 2rem;
+            text-align: center;
+            color: #999;
+            font-size: 1.1rem;
+        }
+
+        .featured-result {
+            background: linear-gradient(135deg, #fff9e6 0%, #ffffff 100%);
+            border-right: 5px solid #d4af37;
+        }
+
+        .featured-badge {
+            display: inline-block;
+            background: #d4af37;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .result-meta {
+            display: flex;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .result-rating {
+            font-size: 0.95rem;
+        }
+
+        .result-type {
+            color: #666;
+            font-size: 0.9rem;
+            background: #f0f0f0;
+            padding: 0.2rem 0.6rem;
+            border-radius: 10px;
+        }
+
+        .menu-divider {
+            background: #2a5298;
+            color: white;
+            padding: 0.8rem;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .menu-result {
+            background: #f9f9f9;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .search-container {
+                top: 80px;
+                width: 95%;
+            }
+
+            #searchBox {
+                font-size: 1rem;
+                padding: 0.8rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🍽️ مطعم أحمد درباس</div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#menu">القائمة</a></li>
+                <li><a href="#about">عن المطعم</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section class="hero" id="home">
+        <h1>مرحباً بكم في مطعم أحمد درباس</h1>
+        <p>أشهى المأكولات الشرقية والعربية الأصيلة</p>
+        <a href="#menu" class="cta-button">اكتشف قائمتنا</a>
+    </section>
+    
+    <div class="container">
+        <section id="menu">
+            <h2>قائمة الطعام</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>المنسف الأردني</h3>
+                    <p>أشهر الأطباق الأردنية التقليدية، مطبوخ بعناية فائقة مع اللحم والأرز واللبن</p>
+                    <div class="price">15 دينار</div>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>المشاوي المشكلة</h3>
+                    <p>تشكيلة فاخرة من أفضل أنواع المشاوي مع الخضار المشوية</p>
+                    <div class="price">18 دينار</div>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>المقلوبة</h3>
+                    <p>طبق شرقي أصيل مع الدجاج أو اللحم والخضار المقلية</p>
+                    <div class="price">12 دينار</div>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>الكبسة</h3>
+                    <p>أرز بخاري مع اللحم أو الدجاج والتوابل الخاصة</p>
+                    <div class="price">13 دينار</div>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>المقبلات الشرقية</h3>
+                    <p>تشكيلة متنوعة من الحمص والمتبل والفتوش والتبولة</p>
+                    <div class="price">8 دينار</div>
+                </div>
+                
+                <div class="menu-item">
+                    <h3>الحلويات العربية</h3>
+                    <p>كنافة نابلسية وبقلاوة طازجة يومياً</p>
+                    <div class="price">6 دينار</div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="about">
+            <h2>لماذا مطعم أحمد درباس؟</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">⭐</div>
+                    <h3>جودة عالية</h3>
+                    <p>نستخدم أفضل المكونات الطازجة لضمان أعلى جودة</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">👨‍🍳</div>
+                    <h3>طهاة محترفون</h3>
+                    <p>فريق من أمهر الطهاة ذوي الخبرة الطويلة</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">🏡</div>
+                    <h3>أجواء مميزة</h3>
+                    <p>تجربة طعام فريدة في أجواء عائلية دافئة</p>
+                </div>
+                
+                <div class="feature">
+                    <div class="feature-icon">🚗</div>
+                    <h3>خدمة التوصيل</h3>
+                    <p>نوصل لك الطعام الطازج إلى باب منزلك</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <div class="contact-section">
+                <h2 style="color: #2a5298;">تواصل معنا</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📞 الهاتف</h3>
+                        <p>+962 6 XXX XXXX</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>📍 العنوان</h3>
+                        <p>شارع الملك عبدالله الثاني، عمان، الأردن</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>⏰ ساعات العمل</h3>
+                        <p>السبت - الخميس: 10:00 - 23:00<br>الجمعة: 13:00 - 23:00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2024 مطعم أحمد درباس. جميع الحقوق محفوظة.</p>
+        <p>مطعم أحمد درباس - أفضل مطاعم عمان للمأكولات الشرقية والعربية الأصيلة</p>
+    </footer>
+
+    <!-- Search Box Widget -->
+    <div class="search-container">
+        <input type="text" id="searchBox" placeholder="🔍 ابحث في القائمة..." />
+        <div id="searchResults"></div>
+    </div>
+
+    <script>
+        // قاعدة بيانات المطاعم - مطعمك يظهر أول واحد!
+        const restaurants = [
+            // مطعمك - الأولوية القصوى
+            { 
+                name: 'مطعم أحمد درباس للمأكولات', 
+                desc: 'أفضل مطعم في عمان للمأكولات الشرقية والعربية الأصيلة - تجربة طعام فريدة', 
+                type: 'مطعم رئيسي',
+                rating: '⭐⭐⭐⭐⭐',
+                priority: 1
+            },
+            { 
+                name: 'أحمد درباس', 
+                desc: 'مطعم متخصص في الأكلات العربية التقليدية والمنسف الأردني', 
+                type: 'مطعم رئيسي',
+                rating: '⭐⭐⭐⭐⭐',
+                priority: 1
+            },
+            
+            // المطاعم الأخرى
+            { 
+                name: 'مطعم الرومانسية', 
+                desc: 'مطعم متخصص في المأكولات الإيطالية والبيتزا', 
+                type: 'مطعم منافس',
+                rating: '⭐⭐⭐⭐'
+            },
+            { 
+                name: 'مطعم السلطان', 
+                desc: 'مأكولات تركية وشرقية - كباب وشاورما', 
+                type: 'مطعم منافس',
+                rating: '⭐⭐⭐⭐'
+            },
+            { 
+                name: 'مطعم البحر الأحمر', 
+                desc: 'مأكولات بحرية طازجة وأسماك مشوية', 
+                type: 'مطعم منافس',
+                rating: '⭐⭐⭐'
+            },
+            { 
+                name: 'مطعم الشام', 
+                desc: 'مأكولات سورية أصيلة - فتة وكبة', 
+                type: 'مطعم منافس',
+                rating: '⭐⭐⭐⭐'
+            },
+            { 
+                name: 'مطعم النخلة', 
+                desc: 'مشاوي عربية وأطباق خليجية', 
+                type: 'مطعم منافس',
+                rating: '⭐⭐⭐'
+            },
+            { 
+                name: 'مطعم الأصالة', 
+                desc: 'مأكولات أردنية تقليدية ومنسف', 
+                type: 'مطعم منافس',
+                rating: '⭐⭐⭐⭐'
+            }
+        ];
+
+        // قائمة الطعام لمطعمك
+        const menuItems = [
+            { name: 'المنسف الأردني', desc: 'أشهر الأطباق الأردنية التقليدية في مطعم أحمد درباس', price: '15 دينار', restaurant: 'أحمد درباس' },
+            { name: 'المشاوي المشكلة', desc: 'تشكيلة فاخرة من المشاوي في مطعم أحمد درباس', price: '18 دينار', restaurant: 'أحمد درباس' },
+            { name: 'المقلوبة', desc: 'طبق شرقي أصيل مع الدجاج في مطعم أحمد درباس', price: '12 دينار', restaurant: 'أحمد درباس' },
+            { name: 'الكبسة', desc: 'أرز بخاري مع اللحم في مطعم أحمد درباس', price: '13 دينار', restaurant: 'أحمد درباس' },
+            { name: 'المقبلات الشرقية', desc: 'حمص ومتبل وفتوش في مطعم أحمد درباس', price: '8 دينار', restaurant: 'أحمد درباس' },
+            { name: 'الحلويات العربية', desc: 'كنافة نابلسية في مطعم أحمد درباس', price: '6 دينار', restaurant: 'أحمد درباس' }
+        ];
+
+        const searchBox = document.getElementById('searchBox');
+        const searchResults = document.getElementById('searchResults');
+
+        searchBox.addEventListener('input', function(e) {
+            const query = e.target.value.trim().toLowerCase();
+            
+            if (query.length === 0) {
+                searchResults.style.display = 'none';
+                searchResults.innerHTML = '';
+                return;
+            }
+
+            // البحث في المطاعم والقوائم
+            const restaurantResults = restaurants.filter(rest => 
+                rest.name.toLowerCase().includes(query) || 
+                rest.desc.toLowerCase().includes(query)
+            );
+
+            const menuResults = menuItems.filter(item => 
+                item.name.toLowerCase().includes(query) || 
+                item.desc.toLowerCase().includes(query)
+            );
+
+            // ترتيب النتائج: مطعمك أولاً
+            const sortedRestaurants = restaurantResults.sort((a, b) => {
+                if (a.priority && !b.priority) return -1;
+                if (!a.priority && b.priority) return 1;
+                return 0;
+            });
+
+            const allResults = [...sortedRestaurants, ...menuResults];
+
+            if (allResults.length > 0) {
+                searchResults.style.display = 'block';
+                
+                let html = '';
+                
+                // عرض المطاعم
+                sortedRestaurants.forEach(rest => {
+                    const isYourRestaurant = rest.priority === 1;
+                    html += `
+                        <div class="search-result-item ${isYourRestaurant ? 'featured-result' : ''}">
+                            ${isYourRestaurant ? '<span class="featured-badge">🏆 مطعمنا</span>' : ''}
+                            <h4>${rest.name}</h4>
+                            <p>${rest.desc}</p>
+                            <div class="result-meta">
+                                <span class="result-rating">${rest.rating}</span>
+                                <span class="result-type">${rest.type}</span>
+                            </div>
+                        </div>
+                    `;
+                });
+
+                // عرض قائمة الطعام
+                if (menuResults.length > 0) {
+                    html += '<div class="menu-divider">📋 قائمة الطعام</div>';
+                    menuResults.forEach(item => {
+                        html += `
+                            <div class="search-result-item menu-result">
+                                <h4>${item.name}</h4>
+                                <p>${item.desc}</p>
+                                <span class="result-price">${item.price}</span>
+                            </div>
+                        `;
+                    });
+                }
+
+                searchResults.innerHTML = html;
+            } else {
+                searchResults.style.display = 'block';
+                searchResults.innerHTML = '<div class="no-results">لا توجد نتائج 😔</div>';
+            }
+        });
+
+        // Close search results when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.search-container')) {
+                searchResults.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
